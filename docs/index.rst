@@ -28,6 +28,5 @@ The following parts describes the top-level folders of Yacl repository.
    src/getting_started
    src/develop/index
    src/research/index
-   src/security
    src/algorithms
    src/changelog
